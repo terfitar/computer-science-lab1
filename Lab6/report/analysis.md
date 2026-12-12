@@ -205,7 +205,7 @@ Drupal поддерживает гибкую настройку рабочих �
 
 
 
-![Товарная схема](.../images/product_scheme.png)
+![Товарная схема](../images/product_scheme.png)
 
 
 
