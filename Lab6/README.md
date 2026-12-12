@@ -12,4 +12,4 @@
 
 
 
-**Иллюстрации:** ![Товарная схема](../images/product_scheme.png), ![Интерфейс Dupal](../images/interface_example.png). Макет не является скриншотом реальной панели Drupal.
+**Иллюстрации:** ![Товарная схема](./images/product_scheme.png), ![Интерфейс Dupal](./images/interface_example.png). Макет не является скриншотом реальной панели Drupal.
