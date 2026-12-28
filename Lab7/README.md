@@ -8,7 +8,7 @@
 
 ## 1.2. Блок-схема
 
-![Блок-схема](../images/interface_example.png)
+![Блок-схема](./images/logic-lab7.png)
 
 ## 1.3. Код для робота 
 
