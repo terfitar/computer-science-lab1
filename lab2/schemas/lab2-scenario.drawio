@@ -1,0 +1,130 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="7_jYe5d68xI0ymMIhePG">
+    <mxGraphModel dx="2603" dy="983" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PAbC25YEkPo65ORUW-nT-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Пользователь" vertex="1">
+          <mxGeometry height="60" width="120" x="-120" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Браузер" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Frontend" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="API" vertex="1">
+          <mxGeometry height="60" width="120" x="910" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Backend" vertex="1">
+          <mxGeometry height="60" width="120" x="1200" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Хранилище данных" vertex="1">
+          <mxGeometry height="60" width="120" x="1460" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-9" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="320" as="sourcePoint" />
+            <mxPoint x="720" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-15" connectable="0" parent="PAbC25YEkPo65ORUW-nT-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Запрос на выгрузку" vertex="1">
+          <mxGeometry relative="1" x="-0.1954" y="3" as="geometry">
+            <mxPoint x="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-10" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="670" y="320" as="sourcePoint" />
+            <mxPoint x="720" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-16" connectable="0" parent="PAbC25YEkPo65ORUW-nT-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Выбор файла на устройстве" vertex="1">
+          <mxGeometry relative="1" x="-0.1636" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-11" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="730" y="290" as="sourcePoint" />
+            <mxPoint x="930" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-17" connectable="0" parent="PAbC25YEkPo65ORUW-nT-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTPS POST" vertex="1">
+          <mxGeometry relative="1" x="-0.1053" y="1" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-12" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="890" y="320" as="sourcePoint" />
+            <mxPoint x="940" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-18" connectable="0" parent="PAbC25YEkPo65ORUW-nT-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="API-вызов,&lt;div&gt;валидация данных&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.044" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-13" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="950" y="320" as="sourcePoint" />
+            <mxPoint x="1000" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-19" connectable="0" parent="PAbC25YEkPo65ORUW-nT-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Сохранение файла" vertex="1">
+          <mxGeometry relative="1" x="0.0651" as="geometry">
+            <mxPoint x="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-21" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="800" y="300" as="sourcePoint" />
+            <mxPoint x="850" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-28" connectable="0" parent="PAbC25YEkPo65ORUW-nT-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Обновление UI,&lt;div&gt;добавление файла в храниелище&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1308" y="-1" as="geometry">
+            <mxPoint x="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-23" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.75;exitDx=0;exitDy=0;" target="PAbC25YEkPo65ORUW-nT-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="350" as="sourcePoint" />
+            <mxPoint x="550" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-27" connectable="0" parent="PAbC25YEkPo65ORUW-nT-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Отображение результата" vertex="1">
+          <mxGeometry relative="1" x="0.0014" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-25" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="310" as="sourcePoint" />
+            <mxPoint x="390" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-26" connectable="0" parent="PAbC25YEkPo65ORUW-nT-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Пользователь видит&lt;div&gt;добавленный файл&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1543" as="geometry">
+            <mxPoint x="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-29" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Схема взаимодействия для сценария: добавление файла в хранилище" vertex="1">
+          <mxGeometry height="30" width="400" x="510" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-30" edge="1" parent="1" source="PAbC25YEkPo65ORUW-nT-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="PAbC25YEkPo65ORUW-nT-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1110" y="360" as="sourcePoint" />
+            <mxPoint x="1160" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PAbC25YEkPo65ORUW-nT-31" connectable="0" parent="PAbC25YEkPo65ORUW-nT-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HTTP 200/201&lt;div&gt;JSON с результатом&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.132" as="geometry">
+            <mxPoint x="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
